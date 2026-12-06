@@ -94,3 +94,94 @@ form button:hover {
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 16px;
 }
+.card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  border-left: 5px solid var(--accent);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card.visited {
+  border-left-color: var(--visited);
+  opacity: 0.75;
+}
+
+.card.visited h3 {
+  text-decoration: line-through;
+  color: #777;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.address {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+.description {
+  font-size: 14px;
+  margin: 0;
+}
+
+.type-badge {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: #fff;
+  background: #607d8b;
+}
+
+.type-храм { background: #8e24aa; }
+.type-усадьба { background: #6d4c41; }
+.type-музей { background: #1565c0; }
+.type-парк { background: #2e7d32; }
+
+.card-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 8px;
+}
+
+.card-actions button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-visited {
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn-visited:hover {
+  background: #256428;
+}
+
+.btn-delete {
+  background: #e53935;
+  color: #fff;
+}
+
+.btn-delete:hover {
+  background: #c62828;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #888;
+  padding: 30px;
+}
