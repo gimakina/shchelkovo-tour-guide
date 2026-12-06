@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Экскурсия по Щёлково</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Экскурсия по Щёлково</h1>
+    <p class="subtitle">Путеводитель по достопримечательностям города</p>
+  </header>
+  <main class="container">
+    <section class="form-section">
+      <h2>Добавить достопримечательность</h2>
+      <form id="place-form">
+        <input type="text" id="name" placeholder="Название" required>
+        <select id="type">
+          <option value="Храм">Храм</option>
+          <option value="Усадьба">Усадьба</option>
+          <option value="Музей">Музей</option>
+          <option value="Парк">Парк</option>
+        </select>
+        <input type="text" id="address" placeholder="Адрес">
+        <input type="text" id="description" placeholder="Описание">
+        <button type="submit">Добавить</button>
+      </form>
+    </section>
+    <section class="controls">
+      <input type="text" id="search" placeholder="Поиск">
+      <select id="filter-type">
+        <option value="">Все типы</option>
+        <option value="Храм">Храм</option>
+        <option value="Усадьба">Усадьба</option>
+        <option value="Музей">Музей</option>
+        <option value="Парк">Парк</option>
+      </select>
+      <select id="filter-visited">
+        <option value="">Все объекты</option>
+        <option value="visited">Посещённые</option>
+        <option value="not-visited">Не посещённые</option>
+      </select>
+    </section>
+    <section id="places-list" class="places-grid"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
